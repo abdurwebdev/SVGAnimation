@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awwwards Concept - Orange Red Minimalist Track</title>
+    
+    <!-- Modern Google Fonts: Space Grotesk (Headers) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Space+Grotesk:wght@600;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lenis Smooth Scroll CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.css">
+
+    <style>
+        :root {
+            --bg-dark: #0a0a0c;
+            --orange-red: #ff3300; /* Solid, vivid high-contrast premium color */
+            --track-dim: rgba(255, 51, 0, 0.08);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+
+        h1, h2 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        /* Lenis smooth scroll optimization container rules */
+        html.lenis, html.lenis body {
+            height: auto;
+        }
+        .lenis-smooth {
+            scroll-behavior: auto !important;
+        }
+        .lenis-smooth [data-lenis-prevent] {
+            overscroll-behavior: contain;
+        }
+
+        ::selection {
+            background: var(--orange-red);
+            color: #000;
+        }
+    </style>
+</head>
+<body class="relative">
+
+    <!-- Fixed full-page SVG Vector Layer -->
+    <div class="absolute top-0 left-0 w-full h-full pointer-events-none z-10 overflow-hidden">
+        <svg id="svg-container" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <!-- Background Static Track Line -->
+            <path id="bg-path" d="" fill="none" stroke="var(--track-dim)" stroke-width="120" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- Animated Drawing Overlay Line (No Gradient, Solid Color) -->
+            <path id="animated-path" d="" fill="none" stroke="var(--orange-red)" stroke-width="120" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+    </div>
+
+    <!-- Main Content Layout Wrapped for Visual Flow Grid -->
+    <main class="relative z-20 w-full">
+        
+        <!-- SECTION 1: LEFT -->
+        <section class="panel min-h-screen flex items-center justify-start px-12 md:px-32 max-w-7xl mx-auto relative">
+            <div class="max-w-xl text-left md:-translate-x-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-[#ff3300]">01 // Direct Manifesto</span>
+                <h1 class="text-6xl md:text-8xl font-extrabold tracking-tight mt-4 mb-6 leading-none">
+                    SOLID <br>IMPACT.
+                </h1>
+                <p class="text-gray-500 text-lg">A sharp structural shift away from soft gradients. Raw, punchy typography meets brutalist, high-contrast vector geometries.</p>
+            </div>
+        </section>
+
+        <!-- SECTION 2: RIGHT -->
+        <section class="panel min-h-screen flex items-center justify-end px-12 md:px-32 max-w-7xl mx-auto relative">
+            <div class="max-w-xl text-left md:translate-x-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-[#ff3300]">02 // Structural Offset</span>
+                <h2 class="text-5xl md:text-7xl font-extrabold mt-2 mb-6">400PX <br>SWING.</h2>
+                <p class="text-gray-500 text-lg">The layout content mirrors the line path. As the line steps far to the right, the typography shifts seamlessly to frame the void.</p>
+            </div>
+        </section>
+
+        <!-- SECTION 3: LEFT -->
+        <section class="panel min-h-screen flex items-center justify-start px-12 md:px-32 max-w-7xl mx-auto relative">
+            <div class="max-w-xl text-left md:-translate-x-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-[#ff3300]">03 // Kinetic Engine</span>
+                <h2 class="text-5xl md:text-7xl font-extrabold mt-2 mb-6">LENIS <br>CONTROL.</h2>
+                <p class="text-gray-500 text-lg">By eliminating natural scrolling jitter, the SVG stroke math locks perfectly onto your mouse wheel velocity with zero tearing.</p>
+            </div>
+        </section>
+
+        <!-- SECTION 4: RIGHT -->
+        <section class="panel min-h-screen flex items-center justify-end px-12 md:px-32 max-w-7xl mx-auto relative">
+            <div class="max-w-xl text-left md:translate-x-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-[#ff3300]">04 // Chromatic Depth</span>
+                <h2 class="text-5xl md:text-7xl font-extrabold mt-2 mb-6">PURE <br>VERMILION.</h2>
+                <p class="text-gray-500 text-lg">International orange-red cuts straight through pitch-dark backdrops, creating crisp, memorable visual hierarchy without unnecessary aesthetic noise.</p>
+            </div>
+        </section>
+
+        <!-- SECTION 5: LEFT -->
+        <section class="panel min-h-screen flex items-center justify-start px-12 md:px-32 max-w-7xl mx-auto relative">
+            <div class="max-w-xl text-left md:-translate-x-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-[#ff3300]">05 // Scroll Space</span>
+                <h2 class="text-5xl md:text-7xl font-extrabold mt-2 mb-6">VECTOR <br>TRACKING.</h2>
+                <p class="text-gray-500 text-lg">Every bezier anchor point's coordinate is mapped dynamically to match the absolute viewport center of each text column.</p>
+            </div>
+        </section>
+
+        <!-- SECTION 6: CENTER FINALE -->
+        <section class="panel min-h-screen flex flex-col justify-center items-center px-12 text-center relative max-w-7xl mx-auto">
+            <span class="text-xs font-mono uppercase tracking-widest text-[#ff3300]">06 // The Terminal</span>
+            <h2 class="text-6xl md:text-9xl font-extrabold mt-4 mb-8 tracking-tighter">END RUN.</h2>
+            <p class="text-gray-500 max-w-md mx-auto mb-12 text-lg">The layout converges into a solid focal point. Six viewports calculated, bound, and executed seamlessly.</p>
+            <a href="#" class="border-2 border-[#ff3300] text-[#ff3300] px-10 py-4 font-bold uppercase tracking-wider hover:bg-[#ff3300] hover:text-black transition-all duration-300">
+                Initiate Project
+            </a>
+        </section>
+    </main>
+
+    <!-- Animation CDNs (GSAP Core, ScrollTrigger, Lenis) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+    <script>
+        // 1. LENIS SMOOTH SCROLLER INITIALIZATION
+        const lenis = new Lenis({
+            duration: 1.1,
+            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+            orientation: 'vertical',
+            gestureOrientation: 'vertical',
+            smoothWheel: true,
+            wheelMultiplier: 1.0,
+            infinite: false,
+        });
+
+        // Pipeline updates straight to GSAP's scroll tracking ticker
+        lenis.on('scroll', ScrollTrigger.update);
+
+        gsap.ticker.add((time) => {
+            lenis.raf(time * 1000);
+        });
+        gsap.ticker.lagSmoothing(0);
+
+
+        // 2. ULTRA-WIDE (400PX) DYNAMIC ZIG-ZAG PATH CALCULATOR
+        function generateWideZigZagPath() {
+            const panels = document.querySelectorAll('.panel');
+            const totalHeight = document.body.scrollHeight;
+            const windowWidth = window.innerWidth;
+            
+            // Fixed exactly at a bold 400px maximum sweep boundary
+            const pathSweepWidth = 400; 
+            const centerPoint = windowWidth / 2;
+            const leftBound = centerPoint - (pathSweepWidth / 2);
+            const rightBound = centerPoint + (pathSweepWidth / 2);
+
+            let pathData = "";
+
+            panels.forEach((panel, index) => {
+                const rect = panel.getBoundingClientRect();
+                const absoluteTop = rect.top + window.scrollY;
+                const sectionCenterY = absoluteTop + (rect.height / 2);
+
+                // Alternates left and right bounds across the full 400px width zone
+                const currentX = (index % 2 === 0) ? leftBound : rightBound;
+
+                if (index === 0) {
+                    // Start slightly above the viewport
+                    pathData += `M ${currentX} ${absoluteTop - 120}`;
+                    pathData += ` L ${currentX} ${sectionCenterY}`;
+                } else {
+                    const prevX = ((index - 1) % 2 === 0) ? leftBound : rightBound;
+                    const prevRect = panels[index - 1].getBoundingClientRect();
+                    const prevCenterY = (prevRect.top + window.scrollY) + (prevRect.height / 2);
+                    
+                    // Center weight calculation for deep, dramatic S-curves
+                    const controlY = prevCenterY + ((sectionCenterY - prevCenterY) / 2);
+
+                    pathData += ` C ${prevX} ${controlY}, ${currentX} ${controlY}, ${currentX} ${sectionCenterY}`;
+                }
+
+                // Smooth structural finish extending off-screen past section 6
+                if (index === panels.length - 1) {
+                    // Center the line for the final exit
+                    pathData += ` C ${currentX} ${sectionCenterY + 150}, ${centerPoint} ${sectionCenterY + 150}, ${centerPoint} ${totalHeight + 100}`;
+                }
+            });
+
+            const bgPath = document.getElementById('bg-path');
+            const animatedPath = document.getElementById('animated-path');
+            
+            bgPath.setAttribute('d', pathData);
+            animatedPath.setAttribute('d', pathData);
+
+            // Re-zero out mask calculations for the solid stroke-dash array
+            const pathLength = animatedPath.getTotalLength();
+            gsap.set(animatedPath, {
+                strokeDasharray: pathLength,
+                strokeDashoffset: pathLength
+            });
+        }
+
+        // Initialize geometric math on page layout boot
+        window.addEventListener('load', () => {
+            generateWideZigZagPath();
+            initAnimations();
+        });
+
+        // Recalculate if viewport changes layout bounds
+        window.addEventListener('resize', () => {
+            generateWideZigZagPath();
+            ScrollTrigger.refresh();
+        });
+
+
+        // 3. GSAP SCROLLMAPPED TRIGGER CONTROLS
+        function initAnimations() {
+            const animatedPath = document.getElementById('animated-path');
+            const pathLength = animatedPath.getTotalLength();
+
+            // Scrub the solid path offset with precision matching the user's viewport percentage
+            gsap.to(animatedPath, {
+                strokeDashoffset: 0,
+                ease: "none",
+                scrollTrigger: {
+                    trigger: "body",
+                    start: "top top",
+                    end: "bottom bottom",
+                    scrub: 0.3, // Ultra-responsive, direct catch-up feel
+                }
+            });
+
+            // Modern text skew-reveal stagger layout
+            document.querySelectorAll('.panel').forEach((panel) => {
+                const header = panel.querySelector('h1, h2');
+                const paragraph = panel.querySelector('p');
+                const label = panel.querySelector('span');
+
+                if (header) {
+                    const tl = gsap.timeline({
+                        scrollTrigger: {
+                            trigger: panel,
+                            start: "top 80%",
+                            end: "top 30%",
+                            toggleActions: "play none none reverse",
+                        }
+                    });
+
+                    tl.fromTo([label, header, paragraph], 
+                        { y: 60, opacity: 0, skewY: 2 },
+                        { y: 0, opacity: 1, skewY: 0, duration: 0.7, stagger: 0.1, ease: "power4.out" }
+                    );
+                }
+            });
+        }
+    </script>
+</body>
+</html>
